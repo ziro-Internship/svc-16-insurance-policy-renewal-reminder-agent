@@ -11,6 +11,7 @@ The Insurance Policy Renewal Reminder Agent is designed for:
 5. Insurance agents who help customers manage policy renewals.
 
 These users may have different levels of technical knowledge. The agent should be simple and easy to use.
+The primary users are insurance employees and insurance agents who manage customer policy renewals. Customers are the recipients of renewal reminders. The initial pilot is designed for a small team of 5–10 users with basic computer knowledge.
 
 ## Their pain today
 
@@ -28,24 +29,24 @@ These problems create confusion, extra work, and inconvenience for insurance cus
 
 ## User Stories
 
-1. As an insurance customer, I want to add my policy details so that I can manage all my insurance policies in one place.
+1. As an insurance employee, I want to find policies expiring in 30, 15 and 7 days so that I can contact customers before their policies expire.
 
-2. As an insurance customer, I want to receive reminders before my policy expiry date so that I can renew my policy on time.
+2. As an insurance employee, I want to calculate renewal premiums automatically so that I can reduce manual calculation errors.
 
-3. As an insurance customer, I want to check my premium amount and renewal details so that I can prepare for the payment.
+3. As an insurance agent, I want the AI agent to draft renewal reminder messages so that I can save time preparing customer communications.
 
-4. As an insurance customer, I want to ask questions about my insurance policy so that I can understand the renewal process easily.
+4. As a team manager, I want to approve reminder messages before they are sent so that I can control customer communication.
 
-5. As an insurance customer, I want to book an appointment with an insurance agent so that I can get personal assistance with my policy renewal.
+5. As an insurance employee, I want to track renewal reminders so that I can identify customers who need follow-up.
 
 ## What success looks like
 
-The project will be successful when:
+The project will be considered successful when:
 
-1. Users can store and retrieve their insurance policy details easily.
-2. The agent can identify upcoming policy renewal dates.
-3. Customers receive reminders before their policies expire.
-4. Users can access available premium and renewal information.
-5. Customers can get assistance with renewal-related questions and appointments.
+1. The agent correctly identifies 100% of eligible test policies in the 30, 15 and 7-day renewal windows.
+2. The premium calculator produces correct results for all valid test cases using the defined formula.
+3. The agent automatically generates renewal reminder drafts.
+4. Every reminder requires human approval before sending.
+5. The system aims to reduce manual renewal follow-up time by at least 50% in a simulated test workflow.
 
-The expected outcome is to reduce missed policy renewals, save customers' time, and improve the insurance renewal experience.
+These are project targets that will be tested using synthetic data.
